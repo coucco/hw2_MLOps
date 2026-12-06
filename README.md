@@ -1,4 +1,5 @@
 Скачайте с Kaggle `train.csv` и поместите его в `data/train.csv`
+
 https://www.kaggle.com/t/1918f3f6435300327d38d6c596f97394
 
 Используются колонки:
