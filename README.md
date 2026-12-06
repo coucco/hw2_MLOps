@@ -30,16 +30,12 @@ python producer.py
 docker compose exec -T clickhouse clickhouse-client --multiquery < sql/01_tables.sql
 ```
 
-Запрос и результат:
-
 ```bash
 docker compose exec -T clickhouse clickhouse-client --query "$(cat sql/02_query.sql)" --format CSVWithNames > results.csv
 ```
 
 ## Оптимизированная
 
-
-Для отдельного теста оптимизированной схемы выполните чистый перезапуск:
 
 ```bash
 docker compose down -v
